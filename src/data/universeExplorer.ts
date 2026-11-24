@@ -57,7 +57,7 @@ export const explorer: Record<'en' | 'id', ExplorerCopy> = {
         },
       },
       ai: {
-        projects: ['ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah', 'TruthLayer', 'NusantaraLearn', 'PresUnivGo', 'Risk Shield System'],
+        projects: ['JOBOT', 'ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah', 'TruthLayer', 'NusantaraLearn', 'PresUnivGo', 'Risk Shield System'],
         extra: { id: 'achievements', label: 'Competitions' },
         notes: {
           'Claude Code': 'Daily AI pair-programmer in the terminal: I use it to design, build, refactor and review real projects faster — with every change still read and verified by me.',
@@ -150,7 +150,7 @@ export const explorer: Record<'en' | 'id', ExplorerCopy> = {
         },
       },
       ai: {
-        projects: ['ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah', 'TruthLayer', 'NusantaraLearn', 'PresUnivGo', 'Risk Shield System'],
+        projects: ['JOBOT', 'ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah', 'TruthLayer', 'NusantaraLearn', 'PresUnivGo', 'Risk Shield System'],
         extra: { id: 'achievements', label: 'Kompetisi' },
         notes: {
           'Claude Code': 'Pair-programmer AI harian di terminal: dipakai untuk merancang, membangun, refactor, dan me-review proyek nyata lebih cepat — setiap perubahan tetap saya baca dan verifikasi.',

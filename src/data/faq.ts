@@ -9,7 +9,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
     items: [
       {
         q: 'Who is Wisnu Alfian Nur Ashar?',
-        a: 'Wisnu is an Information Technology undergraduate at President University (Bekasi, Indonesia) who works as a Full-Stack Engineer across cyber security, AI, software engineering and DevOps, with 3,300+ GitHub contributions across 100+ repositories.',
+        a: 'Wisnu is an Information Technology undergraduate at President University (Bekasi, Indonesia) who works as a Full-Stack Engineer across cyber security, AI, software engineering and DevOps, with 4,010+ GitHub contributions across 114+ repositories.',
       },
       {
         q: 'What does Wisnu do in cyber security?',
@@ -21,7 +21,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
       },
       {
         q: 'What production systems has Wisnu built?',
-        a: 'An ERP/POS platform and e-commerce site for Ashar Grosir Parfum Bekasi that serves thousands of customers (1.34 s load time, 91% good LCP via Cloudflare CDN), plus projects such as SENTINEL-X (threat intelligence), CogniMail (email security), ColonyAI (YOLOv8 colony counting) and Shooply (Go + Next.js microservices).',
+        a: 'An ERP/POS platform and e-commerce site for Ashar Grosir Parfum Bekasi (310K+ requests/month, 1.34 s load time, 91% good LCP via Cloudflare CDN), JOBOT (enterprise AI Command Center & Omnichannel CRM), plus projects such as SENTINEL-X (threat intelligence), CogniMail (email security), ColonyAI (YOLOv8 colony counting) and Shooply (Go + Next.js microservices).',
       },
       {
         q: 'Which open-source projects has Wisnu contributed to?',
@@ -29,7 +29,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
       },
       {
         q: 'Is Wisnu available for internships or work?',
-        a: 'Yes — he is open to internships, full-time roles and freelance projects, including remote work. His most recent role was a Web Development Internship at GAOTEK INC (remote, New York, April–July 2026).',
+        a: 'Yes — he is open to internships, junior/full-time roles, security research and collaborations. He currently works as a Software Engineer Intern at PT Grahabuana Cikarang (Jababeka) and sole Full-Stack Engineer at Ashar Grosir Parfum.',
       },
       {
         q: 'How can I contact Wisnu?',
@@ -43,7 +43,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
     items: [
       {
         q: 'Siapa Wisnu Alfian Nur Ashar?',
-        a: 'Wisnu adalah mahasiswa Teknologi Informasi President University (Bekasi, Indonesia) yang bekerja sebagai Full-Stack Engineer di bidang cyber security, AI, software engineering, dan DevOps, dengan 3.300+ kontribusi GitHub di 100+ repositori.',
+        a: 'Wisnu adalah mahasiswa Teknologi Informasi President University (Bekasi, Indonesia) yang bekerja sebagai Full-Stack Engineer di bidang cyber security, AI, software engineering, dan DevOps, dengan 4.010+ kontribusi GitHub di 114+ repositori.',
       },
       {
         q: 'Apa yang dikerjakan Wisnu di bidang cyber security?',
@@ -55,7 +55,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
       },
       {
         q: 'Sistem produksi apa yang pernah dibangun Wisnu?',
-        a: 'Platform ERP/POS dan website e-commerce Ashar Grosir Parfum Bekasi yang melayani ribuan pelanggan (waktu muat 1,34 detik, 91% LCP baik via Cloudflare CDN), serta proyek seperti SENTINEL-X (threat intelligence), CogniMail (keamanan email), ColonyAI (penghitung koloni dengan YOLOv8), dan Shooply (microservices Go + Next.js).',
+        a: 'Platform ERP/POS dan website e-commerce Ashar Grosir Parfum Bekasi (310K+ request/bulan, waktu muat 1,34 detik, 91% LCP baik via Cloudflare CDN), JOBOT (AI Command Center & CRM Omnichannel), serta proyek seperti SENTINEL-X (threat intelligence), CogniMail (keamanan email), ColonyAI (penghitung koloni dengan YOLOv8), dan Shooply (microservices Go + Next.js).',
       },
       {
         q: 'Ke proyek open-source mana saja Wisnu berkontribusi?',
@@ -63,7 +63,7 @@ export const faq: Record<'en' | 'id', { title: [string, string]; badge: string; 
       },
       {
         q: 'Apakah Wisnu tersedia untuk magang atau bekerja?',
-        a: 'Ya — ia terbuka untuk magang, posisi full-time, dan proyek freelance, termasuk remote. Peran terbarunya adalah Web Development Intern di GAOTEK INC (remote, New York, April–Juli 2026).',
+        a: 'Ya — ia terbuka untuk magang, posisi junior/full-time, riset keamanan, dan kolaborasi. Saat ini ia bekerja sebagai Software Engineer Intern di PT Grahabuana Cikarang (Jababeka) dan Full-Stack Engineer di Ashar Grosir Parfum.',
       },
       {
         q: 'Bagaimana cara menghubungi Wisnu?',

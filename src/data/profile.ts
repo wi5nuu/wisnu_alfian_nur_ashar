@@ -99,7 +99,7 @@ export const profile: Profile = {
         role: "Full-Stack Engineer",
         location: "Bekasi, West Java, Indonesia",
         tagline: "Building Secure, High-Performance Production Systems",
-        summary: "Information Technology undergraduate at President University specializing in Full-Stack Engineering, with 3,300+ GitHub contributions across 100+ repositories. Experienced in building production-ready enterprise systems — including an ERP/POS platform serving thousands of customers through my store website — using Laravel, Next.js, PostgreSQL, Go, and modern cloud technologies. Skilled in external and internal penetration testing with structured vulnerability reporting. Active open-source contributor (NASA, Microsoft, NVIDIA, Hugging Face), OWASP Foundation member, and IBM SkillsBuild AI Builders Challenge participant.",
+        summary: "Information Technology undergraduate at President University specializing in Full-Stack Engineering, with 4,010+ GitHub contributions across 114+ repositories. Experienced in building production-ready enterprise systems — including an ERP/POS platform serving thousands of customers through my store website and internal AI/web platforms at Jababeka — using Laravel, Next.js, PostgreSQL, Go, and modern cloud technologies. Skilled in external and internal penetration testing with structured vulnerability reporting. Active open-source contributor (NASA, Microsoft, NVIDIA, Hugging Face), OWASP Foundation member, and IBM SkillsBuild AI Builders Challenge participant.",
         email: "wisnualfiannurashar@gmail.com",
         phone: "+62 813-9488-2490",
         linkedin: "https://linkedin.com/in/wisnu-alfian-nur-ashar",
@@ -185,7 +185,7 @@ export const profile: Profile = {
             type: "Internship",
             duration: "August 2026 - December 2026",
             location: "Cikarang, Bekasi (On-site)",
-            description: "Full-stack development intern in Digital Operation Department at Jababeka's leading property developer. Perform minor bug fixing, handle technical support tickets, and maintain databases. Develop system enhancements using PHP, Node.js, Vue.js frameworks. Conduct deployment testing, intensive QA/UAT, and collaborate across functional teams. Apply strong SDLC understanding with relational databases, NoSQL, cloud databases, and system integration.",
+            description: "Full-stack development intern in Digital Operation Department at Jababeka's leading property developer. Built internal production platforms including JOBOT (AI Command Center & Omnichannel CRM with multi-provider LLM routing & RAG), Water Meter Management PWA (camera capture, OCR, maps, per-cluster dashboards), Industrial Visit booking platform (Xendit invoicing, webhooks, automated vouchers, WhatsApp/email notifications, 3 admin roles), PDF Toolkit (30 on-device tools, 87 automated tests, Docker), and Land Certification modules (Laravel + PostgreSQL). Conducts deployment testing, QA/UAT, and cross-functional collaboration.",
             skills: ["PHP", "Node.js", "Vue.js", "SDLC", "MySQL", "NoSQL", "Cloud Databases", "System Integration", "QA/UAT"]
         },
         {
@@ -298,6 +298,16 @@ export const profile: Profile = {
             description: "Enterprise-grade expense requisition system built with Clean Architecture on ASP.NET MVC 10, Entity Framework Core, and SQL Server. Features multi-tier approval workflows, fraud detection with real-time flagging, 3-way matching (PO/Invoice/Goods Receipt), vendor management, immutable audit logs, and comprehensive finance dashboard with KPI tracking. Implements BCrypt password hashing, AES-256-GCM encryption, and rate limiting for security.",
             techStack: ["ASP.NET MVC 10", ".NET 10", "C#", "SQL Server", "Entity Framework Core", "xUnit", "Bootstrap 5", "BCrypt.Net", "FluentValidation"],
             image: "/projects/zentic.webp"
+        },
+        {
+            title: "JOBOT",
+            role: "Lead Full-Stack & AI Architect",
+            status: "Production",
+            featured: true,
+            link: "#",
+            description: "Enterprise AI Command Center & Omnichannel CRM platform uniting WhatsApp automation (Hermes Gateway), RAG Knowledge Base, AI Training, AI Simulator, and multi-provider LLM cost routing (Claude, DeepSeek, GPT, Gemini, Qwen, Mistral, Ollama/vLLM). Features per-task model assignment (Reply, Classification, Training), Leads & Sales Queue, Survey Scheduling, Service Tickets, Business Insights, PII data masking for UU PDP compliance, RBAC, audit logs, and automated backups.",
+            techStack: ["Next.js", "TypeScript", "RAG", "Multi-LLM Router", "WhatsApp Gateway", "PostgreSQL", "Redis", "Docker", "Tailwind CSS"],
+            image: "/projects/jobot.webp"
         },
         {
             title: "Finance-Requester",

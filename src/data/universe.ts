@@ -79,14 +79,14 @@ export const universe: Record<'en' | 'id', UniverseCopy> = {
         game: 'Neuron Chain',
         mission: 'Fire one neuron per layer, input → output, before time runs out.',
         skills: ['Claude Code', 'AI Agents', 'MCP', 'RAG', 'Google Gemini', 'FastAPI', 'YOLOv8', 'OpenCV', 'Hugging Face'],
-        proofs: ['ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah'],
+        proofs: ['JOBOT', 'ColonyAI', 'CogniMail', 'Wanar AI v2.0'],
       },
       {
         id: 'software',
         label: 'Software',
         title: 'Software Engineering',
         blurb:
-          'Full-stack systems end to end: Laravel, Next.js, Go and ASP.NET on PostgreSQL. An ERP/POS platform serving thousands of customers, 1.34 s load time and 91% good LCP, plus 3,300+ GitHub contributions.',
+          'Full-stack systems end to end: Laravel, Next.js, Go and ASP.NET on PostgreSQL. An ERP/POS platform serving thousands of customers, 1.34 s load time and 91% good LCP, plus 4,010+ GitHub contributions.',
         game: 'Bug Hunt',
         mission: 'Patch the flashing services before they crash.',
         skills: ['Laravel', 'Next.js', 'TypeScript', 'Golang', 'PostgreSQL', 'Astro', 'WhatsApp Gateway', 'Email Gateway', 'Webhooks'],
@@ -146,14 +146,14 @@ export const universe: Record<'en' | 'id', UniverseCopy> = {
         game: 'Neuron Chain',
         mission: 'Aktifkan satu neuron per lapisan, input → output, sebelum waktu habis.',
         skills: ['Claude Code', 'AI Agents', 'MCP', 'RAG', 'Google Gemini', 'FastAPI', 'YOLOv8', 'OpenCV', 'Hugging Face'],
-        proofs: ['ColonyAI', 'CogniMail', 'Wanar AI v2.0', 'Grawizah'],
+        proofs: ['JOBOT', 'ColonyAI', 'CogniMail', 'Wanar AI v2.0'],
       },
       {
         id: 'software',
         label: 'Software',
         title: 'Rekayasa Perangkat Lunak',
         blurb:
-          'Sistem full-stack dari hulu ke hilir: Laravel, Next.js, Go, dan ASP.NET di atas PostgreSQL. Platform ERP/POS yang melayani ribuan pelanggan, waktu muat 1,34 detik dan 91% LCP baik, plus 3.300+ kontribusi GitHub.',
+          'Sistem full-stack dari hulu ke hilir: Laravel, Next.js, Go, dan ASP.NET di atas PostgreSQL. Platform ERP/POS yang melayani ribuan pelanggan, waktu muat 1,34 detik dan 91% LCP baik, plus 4.010+ kontribusi GitHub.',
         game: 'Bug Hunt',
         mission: 'Perbaiki layanan yang berkedip sebelum crash.',
         skills: ['Laravel', 'Next.js', 'TypeScript', 'Golang', 'PostgreSQL', 'Astro', 'WhatsApp Gateway', 'Email Gateway', 'Webhooks'],

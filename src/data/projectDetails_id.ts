@@ -1,6 +1,29 @@
 import type { ProjectDetail } from './projectDetails';
 
 export const projectDetailsId: Record<string, ProjectDetail> = {
+  'jobot': {
+    slug: 'jobot',
+    problemStatement: 'Tim sales dan operasional layanan pelanggan sering kewalahan menghadapi percakapan WhatsApp yang tercecer, tindak lanjut leads manual, jawaban AI yang tidak konsisten, serta biaya API LLM yang sulit dikontrol. Bergantung pada satu vendor AI memicu risiko vendor lock-in dan gangguan layanan, sementara penggunaan proxy tidak resmi tanpa pengawasan berisiko melanggar privasi data dan UU PDP. Perusahaan membutuhkan satu AI Command Center terpadu yang menggabungkan operasional CRM omnichannel, RAG berbasis dokumen, simulasi/pelatihan AI, dan tata kelola biaya multi-provider LLM.',
+    solution: 'JOBOT (AI Command Center) adalah platform CRM Omnichannel dan orkestrasi AI tingkat perusahaan untuk mengotomatisasi percakapan pelanggan, antrian sales, dan analitik bisnis secara menyeluruh. Dilengkapi pusat kontrol Provider AI & Biaya yang memungkinkan pergantian backend tanpa ubah kode — mendukung API resmi (Anthropic Claude, DeepSeek, OpenAI GPT, Google Gemini, Mistral AI, Alibaba Cloud Qwen, Moonshot Kimi, Z.ai GLM), gerbang multi-model (OpenRouter, OpenCode Zen), inferensi lokal (Ollama/vLLM), hingga endpoint kustom OpenAI-compatible — dengan pemetaan model terpisah untuk Balasan, Klasifikasi, dan Training serta pagar pengaman privasi UU PDP.',
+    howToUse: '1. Pilih dan konfigurasikan provider AI (API resmi, OpenRouter, atau Ollama/vLLM lokal) di menu Provider AI & Biaya lalu jalankan Tes Koneksi AI. 2. Unggah SOP, katalog produk, dan FAQ perusahaan ke Knowledge Base (RAG) serta atur perilaku agen di AI Training. 3. Uji akurasi jawaban dan estimasi biaya token secara aman di Simulator AI sebelum aktif ke pelanggan. 4. Hubungkan Hermes WhatsApp Gateway untuk mengelola Inbox Omnichannel, Antrian Sales, Leads & Pelanggan, Campaign WhatsApp, Jadwal Survei, Tiket Layanan, dan pantau performa lewat Insight Bisnis serta Audit Aktivitas.',
+    impact: 'Menghilangkan ketergantungan pada satu vendor AI karena operator dapat mengganti provider dan model per jenis tugas (Balasan, Klasifikasi, Training) dalam hitungan detik tanpa mengubah kode — menekan biaya token secara signifikan. Menyatukan seluruh operasional WhatsApp, antrian sales, jadwal survei, dan tiket layanan dalam satu pusat komando yang aman melalui penyamaran data PII, RBAC, audit aktivitas, dan backup otomatis.',
+    keyFeatures: [
+      { title: 'Tata Kelola Multi-Provider AI & Biaya', description: 'Pergantian instan lintas 12+ backend AI (Claude, DeepSeek, GPT, Gemini, Mistral, Qwen, Kimi, Z.ai, OpenRouter, Ollama/vLLM, Kustom) tanpa ubah kode, dilengkapi transparansi harga per 1 juta token, pemetaan model terpisah (Balasan, Klasifikasi, Training), dan pengujian koneksi AI.' },
+      { title: 'CRM Omnichannel & Hermes WhatsApp', description: 'Inbox Omnichannel terpadu bertenaga Hermes WhatsApp Gateway, terhubung langsung dengan Antrian Sales, manajemen Leads & Pelanggan, Campaign WhatsApp, Jadwal Survei, dan Tiket Layanan.' },
+      { title: 'Knowledge Base (RAG), Training & Simulator', description: 'Pipeline Retrieval-Augmented Generation (RAG) berbasis dokumen perusahaan yang dipadukan dengan modul AI Training dan Simulator AI interaktif untuk memvalidasi kualitas jawaban dan biaya sebelum live.' },
+      { title: 'Privasi Data & Kepatuhan UU PDP', description: 'Dilengkapi fitur penyamaran data sensitif (PII masking), peringatan risiko layanan reseller/proxy tidak resmi, verifikasi uji model, serta panduan kepatuhan kebijakan data sesuai UU PDP.' },
+      { title: 'Insight Bisnis & Laporan Otomatis', description: 'Dashboard Ringkasan eksekutif, analitik Insight Bisnis berbasis AI, serta pembuatan Laporan & Dokumen terstruktur untuk memantau konversi leads dan performa operasional secara real-time.' },
+      { title: 'Operasional Sistem Kelas Enterprise', description: 'Manajemen Pengguna berbasis peran (RBAC), Audit Aktivitas menyeluruh, pemantauan Status Server real-time, dan Backup Data terjadwal untuk keandalan sistem produksi.' }
+    ],
+    architecture: 'Arsitektur web full-stack modular: antarmuka Command Center modern berbasis TypeScript/React yang terhubung ke backend orkestrasi AI multi-provider dan CRM. Lapisan AI mengabstraksi SDK resmi dan endpoint OpenAI-compatible dengan routing model per tugas (balasan, klasifikasi, training) serta pipeline RAG. Modul operasional menyinkronkan percakapan real-time melalui Hermes WhatsApp Gateway di atas penyimpanan relasional, caching/antrean, middleware RBAC, pencatatan audit, dan backup otomatis.',
+    detailedTechStack: [
+      { category: 'Orkestrasi AI & RAG', items: ['Multi-LLM Router', 'Knowledge Base (RAG)', 'Anthropic Claude', 'DeepSeek', 'OpenAI GPT', 'Google Gemini', 'Ollama / vLLM', 'Simulator AI'] },
+      { category: 'Frontend Command Center', items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'] },
+      { category: 'Omnichannel & CRM', items: ['Hermes WhatsApp Gateway', 'Inbox Omnichannel', 'Antrian Sales', 'Campaign Engine', 'Tiket & Jadwal Survei'] },
+      { category: 'Keamanan & Tata Kelola', items: ['Kepatuhan UU PDP', 'Penyamaran Data PII', 'RBAC', 'Audit Aktivitas', 'Backup Otomatis'] },
+      { category: 'Data & Infrastruktur', items: ['PostgreSQL', 'Redis', 'Docker', 'Monitoring Server'] }
+    ]
+  },
   'cognimail': {
     slug: 'cognimail',
     problemStatement: 'Keamanan email modern menghadapi vektor ancaman yang kian canggih — filter spam tradisional berbasis aturan gagal menghadapi phishing zero-day, payload HTML/JS terselubung, spoofing domain homograph, dan pola anomali halus. Organisasi kesulitan menemukan platform keamanan email self-hosted yang memiliki deteksi multi-layer, adaptasi machine learning berkelanjutan, penjelas keamanan transparan, dan isolasi data tingkat mailbox yang ketat antara pengawasan admin dan pengguna akhir.',

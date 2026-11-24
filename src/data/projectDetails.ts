@@ -10,6 +10,29 @@ export interface ProjectDetail {
 }
 
 export const projectDetails: Record<string, ProjectDetail> = {
+  'jobot': {
+    slug: 'jobot',
+    problemStatement: 'Growing sales and customer-operations teams struggle with fragmented WhatsApp chats, manual lead follow-ups, inconsistent AI responses, and unpredictable LLM API bills. Relying on a single AI vendor creates vendor lock-in and outage risks, while ad-hoc proxy usage threatens customer data privacy and UU PDP compliance. Businesses need a unified AI Command Center that combines omnichannel CRM operations, document-grounded RAG, safe AI simulation/training, and transparent multi-provider LLM cost governance in one production platform.',
+    solution: 'JOBOT (AI Command Center) is an enterprise omnichannel CRM and AI orchestration platform built to automate customer conversations, sales queues, and internal intelligence end-to-end. It features a hot-swappable Multi-Provider AI & Cost Control hub supporting official APIs (Anthropic Claude, DeepSeek, OpenAI GPT, Google Gemini, Mistral AI, Alibaba Cloud Qwen, Moonshot Kimi, Z.ai GLM), multi-model gateways (OpenRouter, OpenCode Zen), local inference (Ollama/vLLM), and custom OpenAI-compatible endpoints—with independent model routing for Reply, Classification, and Training workloads, plus built-in PII masking and UU PDP compliance guardrails.',
+    howToUse: '1. Configure an AI provider (official API, OpenRouter, or local Ollama/vLLM) in Provider AI & Biaya and run connection tests. 2. Upload company SOPs, product catalogs, and FAQs into Knowledge Base (RAG) and refine behavior in AI Training. 3. Validate responses and token costs safely in Simulator AI before going live. 4. Connect the Hermes WhatsApp Gateway to handle Omnichannel Inbox messages, route prospects into Antrian Sales & Leads, schedule surveys, run WhatsApp Campaigns, and monitor KPIs via Insight Bisnis & Audit Aktivitas.',
+    impact: 'Eliminates AI vendor lock-in by allowing operators to switch LLM providers and models per task (Reply, Classification, Training) in seconds with zero code changes—optimizing token spend across official and local models. Centralizes omnichannel WhatsApp operations, sales queues, survey scheduling, and service tickets into one command center while protecting sensitive customer data through PII masking, RBAC, immutable activity audits, and scheduled backups.',
+    keyFeatures: [
+      { title: 'Multi-Provider AI & Cost Governance', description: 'Zero-code switching across 12+ AI backends (Claude, DeepSeek, GPT, Gemini, Mistral, Qwen, Kimi, Z.ai, OpenRouter, Ollama/vLLM, Custom) with per-1M-token cost visibility, independent model routing for Reply/Classification/Training, and built-in model health checks.' },
+      { title: 'Omnichannel CRM & Hermes WhatsApp', description: 'Unified Omnichannel Inbox powered by the Hermes WhatsApp Gateway, integrated with Sales Queue (Antrian Sales), Leads & Customer CRM, targeted WhatsApp Campaigns, Survey Scheduling, and Service Ticketing.' },
+      { title: 'Knowledge Base (RAG), Training & Simulator', description: 'Document-grounded Retrieval-Augmented Generation (RAG) paired with dedicated AI Training workflows and an interactive AI Simulator so teams can test answer accuracy and token cost before deploying to customers.' },
+      { title: 'UU PDP Privacy & Guardrails', description: 'Built-in PII data masking (penyamaran data), third-party proxy risk warnings, model authenticity checks, and explicit compliance reminders to align enterprise AI usage with Indonesia UU PDP data protection standards.' },
+      { title: 'Business Insights & Automated Reports', description: 'Executive overview dashboard, AI-driven Business Insights, and structured Reports & Documents generation for real-time visibility into lead conversion, response quality, and operational throughput.' },
+      { title: 'Enterprise System Operations', description: 'Granular User Management (RBAC), comprehensive Activity Audit logs, live Server Status telemetry, and automated Data Backup workflows for reliable production operations.' }
+    ],
+    architecture: 'Modular full-stack web architecture: modern TypeScript/React Command Center UI communicating with a multi-provider AI orchestration and CRM backend. The AI layer abstracts official SDKs and OpenAI-compatible gateways with per-task model routing (reply, classification, training) and a RAG retrieval pipeline. Operational modules synchronize real-time conversations through the Hermes WhatsApp Gateway, backed by relational storage, caching/queues, RBAC middleware, audit logging, and automated backup jobs.',
+    detailedTechStack: [
+      { category: 'AI Orchestration & RAG', items: ['Multi-LLM Router', 'RAG Knowledge Base', 'Anthropic Claude', 'DeepSeek', 'OpenAI GPT', 'Google Gemini', 'Ollama / vLLM', 'AI Simulator'] },
+      { category: 'Frontend Command Center', items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'] },
+      { category: 'Omnichannel & CRM', items: ['Hermes WhatsApp Gateway', 'Omnichannel Inbox', 'Sales Queue', 'Campaign Engine', 'Ticketing & Survey Scheduler'] },
+      { category: 'Security & Governance', items: ['UU PDP Guardrails', 'PII Data Masking', 'RBAC', 'Activity Audit Trail', 'Automated Backup'] },
+      { category: 'Data & Infrastructure', items: ['PostgreSQL', 'Redis', 'Docker', 'Server Telemetry'] }
+    ]
+  },
   'cognimail': {
     slug: 'cognimail',
     problemStatement: 'Modern email security faces increasingly sophisticated threat vectors — traditional rule-based spam filters fail against zero-day phishing, obfuscated HTML/JS payloads, homograph domain spoofing, and subtle anomaly patterns. Organizations struggle with email security platforms that lack multi-layered detection, continuous machine learning adaptation, transparent security explanations, and strict mailbox-level isolation between administrative oversight and end-user access.',

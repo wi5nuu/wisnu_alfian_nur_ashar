@@ -99,7 +99,7 @@ export const profile: Profile = {
         role: "Full-Stack Engineer",
         location: "Bekasi, West Java, Indonesia",
         tagline: "Membangun Sistem Produksi yang Aman dan Berkinerja Tinggi",
-        summary: "Mahasiswa Teknologi Informasi President University dengan spesialisasi Full-Stack Engineering, dengan 3.300+ kontribusi GitHub pada 100+ repositori. Berpengalaman membangun sistem enterprise siap produksi — termasuk platform ERP/POS yang melayani ribuan pelanggan melalui website toko saya — menggunakan Laravel, Next.js, PostgreSQL, Go, dan teknologi cloud modern. Terampil dalam penetration testing eksternal dan internal disertai pelaporan kerentanan yang terstruktur. Kontributor open-source aktif (NASA, Microsoft, NVIDIA, Hugging Face), anggota OWASP Foundation, dan peserta IBM SkillsBuild AI Builders Challenge.",
+        summary: "Mahasiswa Teknologi Informasi President University dengan spesialisasi Full-Stack Engineering, dengan 4.010+ kontribusi GitHub pada 114+ repositori. Berpengalaman membangun sistem enterprise siap produksi — termasuk platform ERP/POS yang melayani ribuan pelanggan melalui website toko saya serta platform internal & AI di Jababeka — menggunakan Laravel, Next.js, PostgreSQL, Go, dan teknologi cloud modern. Terampil dalam penetration testing eksternal dan internal disertai pelaporan kerentanan yang terstruktur. Kontributor open-source aktif (NASA, Microsoft, NVIDIA, Hugging Face), anggota OWASP Foundation, dan peserta IBM SkillsBuild AI Builders Challenge.",
         email: "wisnualfiannurashar@gmail.com",
         phone: "+62 813-9488-2490",
         linkedin: "https://linkedin.com/in/wisnu-alfian-nur-ashar",
@@ -185,7 +185,7 @@ export const profile: Profile = {
             type: "Magang",
             duration: "Agustus 2026 - Desember 2026",
             location: "Cikarang, Bekasi (On-site)",
-            description: "Magang full-stack development di Departemen Operasi Digital pada pengembang properti terkemuka Jababeka. Melakukan perbaikan bug minor, menangani tiket dukungan teknis, dan memelihara database. Mengembangkan peningkatan sistem menggunakan framework PHP, Node.js, Vue.js. Melakukan pengujian deployment, QA/UAT intensif, dan berkolaborasi lintas tim fungsional. Menerapkan pemahaman SDLC yang kuat dengan database relasional, NoSQL, cloud database, dan integrasi sistem.",
+            description: "Magang full-stack development di Departemen Operasi Digital pada pengembang properti terkemuka Jababeka. Membangun berbagai platform produksi internal termasuk JOBOT (AI Command Center & CRM Omnichannel dengan routing multi-provider LLM & RAG), Water Meter Management PWA (kamera, OCR, peta, dashboard per klaster), platform booking Industrial Visit (Xendit invoicing, webhook, voucher otomatis, notifikasi WhatsApp/email, 3 role admin), PDF Toolkit (30 alat dokumen on-device, 87 tes otomatis, Docker), serta modul Sertifikasi Lahan (Laravel + PostgreSQL). Melakukan pengujian deployment, QA/UAT, dan kolaborasi lintas tim.",
             skills: ["PHP", "Node.js", "Vue.js", "SDLC", "MySQL", "NoSQL", "Cloud Databases", "Integrasi Sistem", "QA/UAT"]
         },
         {
@@ -298,6 +298,16 @@ export const profile: Profile = {
             description: "Sistem pengajuan pengeluaran kelas perusahaan yang dibangun dengan Arsitektur Bersih di ASP.NET MVC 10, Entity Framework Core, dan SQL Server. Menampilkan alur kerja persetujuan multi-tingkat, deteksi penipuan dengan penandaan real-time, pencocokan 3 arah (PO/Faktur/Penerimaan Barang), manajemen vendor, log audit yang tidak dapat diubah, dan dasbor keuangan komprehensif dengan pelacakan KPI. Mengimplementasikan hashing kata sandi BCrypt, enkripsi AES-256-GCM, dan pembatasan laju untuk keamanan.",
             techStack: ["ASP.NET MVC 10", ".NET 10", "C#", "SQL Server", "Entity Framework Core", "xUnit", "Bootstrap 5", "BCrypt.Net", "FluentValidation"],
             image: "/projects/zentic.webp"
+        },
+        {
+            title: "JOBOT",
+            role: "Lead Full-Stack & Arsitek AI",
+            status: "Produksi",
+            featured: true,
+            link: "#",
+            description: "Platform AI Command Center & CRM Omnichannel tingkat perusahaan yang menyatukan otomasi WhatsApp (Hermes Gateway), Knowledge Base (RAG), AI Training, Simulator AI, dan manajemen multi-provider LLM beserta biayanya (Claude, DeepSeek, GPT, Gemini, Qwen, Mistral, Ollama/vLLM). Dilengkapi pemetaan model per tugas (Balasan, Klasifikasi, Training), Antrian Sales & Leads, Jadwal Survei, Tiket Layanan, Insight Bisnis, penyamaran data (kepatuhan UU PDP), RBAC, audit aktivitas, dan backup otomatis.",
+            techStack: ["Next.js", "TypeScript", "RAG", "Multi-LLM Router", "WhatsApp Gateway", "PostgreSQL", "Redis", "Docker", "Tailwind CSS"],
+            image: "/projects/jobot.webp"
         },
         {
             title: "Finance-Requester",
