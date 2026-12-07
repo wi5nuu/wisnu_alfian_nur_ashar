@@ -14,6 +14,10 @@ interface Profile {
         facebook: string;
         line: string;
         website: string;
+        orcid?: string;
+        googleScholar?: string;
+        zenodo?: string;
+        jerichoDoi?: string;
     };
     skills: {
         programming: { name: string; icon?: string }[];
@@ -108,6 +112,10 @@ export const profile: Profile = {
         facebook: "https://www.facebook.com/profile.php?id=100083734252734&mibextid=kFxxJD",
         line: "https://line.me/ti/p/PlhxJgbURY",
         website: "https://www.wisnualfiannurashar.my.id",
+        orcid: "https://orcid.org/0009-0009-5828-0221",
+        googleScholar: "https://scholar.google.com/citations?user=ygk5XD8AAAAJ",
+        zenodo: "https://zenodo.org/communities/wanar-research",
+        jerichoDoi: "https://doi.org/10.5281/zenodo.24913901",
     },
     skills: {
         programming: [
@@ -310,6 +318,16 @@ export const profile: Profile = {
             image: "/projects/jobot.webp"
         },
         {
+            title: "JERICHO",
+            role: "Pencipta & Arsitek Keamanan",
+            status: "Terpublikasi (DOI: 10.5281/zenodo.24913901)",
+            featured: true,
+            github: "https://github.com/wi5nuu/JERICHO",
+            link: "https://doi.org/10.5281/zenodo.24913901",
+            description: "Platform Continuous Security Monitoring berbasis Rules of Engagement (RoE) yang dipublikasikan di Zenodo (DOI: 10.5281/zenodo.24913901) di bawah WANAR Research. Menggabungkan engine pemindaian non-destruktif berbasis Rust/Tokio (passive discovery, DNS/HTTP fingerprinting, Nuclei, Nmap, testssl.sh), API Laravel 13 dengan ScopeGuard, skor risiko CVSS, gerbang persetujuan human-in-the-loop, WebSocket real-time Laravel Reverb, dasbor SOC dwibahasa Vue 3, serta jembatan Model Context Protocol (MCP) untuk agen AI.",
+            techStack: ["Rust", "Tokio", "Laravel 13", "Vue 3", "PostgreSQL", "Redis", "MCP", "Docker", "Tailwind CSS"],
+        },
+        {
             title: "Finance-Requester",
             role: "Pengembang Full-Stack",
             status: "Selesai",
@@ -349,7 +367,7 @@ export const profile: Profile = {
             featured: true,
             github: "https://github.com/wi5nuu/grawizah.com",
             link: "https://grawizah-com.vercel.app/",
-            description: "Platform Intelijen Perdagangan Global berbasis AI untuk membantu UMKM Indonesia berkembang secara global. Dibangun oleh tim 'Successful Failures' (Wisnu sebagai Ketua Tim, bersama Reza Fahlevi dan Praisilia Pandoh dari Universitas Presiden). Menampilkan pencocokan AI saraf bertenaga Groq Llama 3.3, klasifikasi Kode HS otomatis, pemetaan jaringan rantai pasok real-time, pembanding harga pesaing, dan penerjemah perdagangan dwibahasa yang mendukung 14 bahasa. Memenangkan kategori Pengembang Web di TechSprint Innovation Cup 2026 yang diselenggarakan oleh Codelab Indonesia.",
+            description: "Platform Intelijen Perdagangan Global berbasis AI untuk membantu UMKM Indonesia berkembang secara global. Dibangun oleh tim 'Successful Failures' (Wisnu sebagai Ketua Tim, bersama Reza Fahlevi dan Praisilia Pandoh dari Universitas Presiden). Menampilkan pencocokan AI saraf bertenaga Groq Llama 3.3, klasifikasi Kode HS otomatis, pemetaan jaringan rantai pasok real-time, pembanding harga pesaing, dan penerjemah perdagangan dwibahasa yang mendukung 14 bahasa. Dikembangkan untuk kategori Pengembang Web di TechSprint Innovation Cup 2026 yang diselenggarakan oleh Codelab Indonesia.",
             techStack: ["Groq Llama 3.3", "Next.js 14", "Go (Golang)", "TypeScript", "Supabase", "AI/ML", "Tailwind CSS", "JWT"],
             image: "/projects/grawizah.webp"
         },
@@ -635,7 +653,7 @@ export const profile: Profile = {
     ],
     competitions: [
         {
-            name: "Juara Vibe Coding",
+            name: "Peserta Vibe Coding",
             issuer: "Google",
             date: "Juni 2026",
             category: "participant",
@@ -662,7 +680,7 @@ export const profile: Profile = {
             name: "AI Open Innovation Challenge 2026",
             issuer: "President University & Kemenko Perekonomian RI",
             date: "Februari – Agustus 2026",
-            category: "winner",
+            category: "participant",
             description: "Kompetisi inovasi AI tingkat nasional yang diselenggarakan oleh President University & Kemenko Perekonomian RI dengan 1.041+ peserta se-Indonesia. Mengembangkan solusi AI kategori Healthcare (ColonyAI) untuk penghitungan koloni mikrobiologi otomatis, presisi laboratorium, dan kepatuhan standar ISO 17025.",
             image: "/certifications/aiopeninnovationchallenge.webp"
         }

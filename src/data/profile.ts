@@ -14,6 +14,10 @@ interface Profile {
         facebook: string;
         line: string;
         website: string;
+        orcid?: string;
+        googleScholar?: string;
+        zenodo?: string;
+        jerichoDoi?: string;
     };
     skills: {
         programming: { name: string; icon?: string }[];
@@ -108,6 +112,10 @@ export const profile: Profile = {
         facebook: "https://www.facebook.com/profile.php?id=100083734252734&mibextid=kFxxJD",
         line: "https://line.me/ti/p/PlhxJgbURY",
         website: "https://www.wisnualfiannurashar.my.id",
+        orcid: "https://orcid.org/0009-0009-5828-0221",
+        googleScholar: "https://scholar.google.com/citations?user=ygk5XD8AAAAJ",
+        zenodo: "https://zenodo.org/communities/wanar-research",
+        jerichoDoi: "https://doi.org/10.5281/zenodo.24913901",
     },
     skills: {
         programming: [
@@ -310,6 +318,16 @@ export const profile: Profile = {
             image: "/projects/jobot.webp"
         },
         {
+            title: "JERICHO",
+            role: "Creator & Security Architect",
+            status: "Published (DOI: 10.5281/zenodo.24913901)",
+            featured: true,
+            github: "https://github.com/wi5nuu/JERICHO",
+            link: "https://doi.org/10.5281/zenodo.24913901",
+            description: "RoE-governed Continuous Security Monitoring Platform published on Zenodo (DOI: 10.5281/zenodo.24913901) under WANAR Research. Combines a non-destructive Rust/Tokio scanning engine (passive discovery, DNS/HTTP fingerprinting, Nuclei, Nmap, testssl.sh), Laravel 13 API with ScopeGuard, CVSS risk scoring, human-in-the-loop approval gate, Laravel Reverb realtime WebSockets, Vue 3 bilingual SOC dashboard, and a Model Context Protocol (MCP) bridge for AI agents.",
+            techStack: ["Rust", "Tokio", "Laravel 13", "Vue 3", "PostgreSQL", "Redis", "MCP", "Docker", "Tailwind CSS"],
+        },
+        {
             title: "Finance-Requester",
             role: "Full-Stack Developer",
             status: "Completed",
@@ -349,7 +367,7 @@ export const profile: Profile = {
             featured: true,
             github: "https://github.com/wi5nuu/grawizah.com",
             link: "https://grawizah-com.vercel.app/",
-            description: "AI-native Global Trade Intelligence Platform empowering Indonesian MSMEs to scale globally. Built by team 'Successful Failures' (Wisnu as Team Leader, with Reza Fahlevi and Praisilia Pandoh from President University). Features neural AI matchmaking powered by Groq Llama 3.3, automated HS Code classification, real-time supply chain network mapping, competitor price benchmarking, and a multilingual trade translator supporting 14 languages. Won Web Developer category at TechSprint Innovation Cup 2026 organized by Codelab Indonesia.",
+            description: "AI-native Global Trade Intelligence Platform empowering Indonesian MSMEs to scale globally. Built by team 'Successful Failures' (Wisnu as Team Leader, with Reza Fahlevi and Praisilia Pandoh from President University). Features neural AI matchmaking powered by Groq Llama 3.3, automated HS Code classification, real-time supply chain network mapping, competitor price benchmarking, and a multilingual trade translator supporting 14 languages. Built for the Web Developer category at TechSprint Innovation Cup 2026 organized by Codelab Indonesia.",
             techStack: ["Groq Llama 3.3", "Next.js 14", "Go (Golang)", "TypeScript", "Supabase", "AI/ML", "Tailwind CSS", "JWT"],
             image: "/projects/grawizah.webp"
         },
@@ -635,7 +653,7 @@ export const profile: Profile = {
     ],
     competitions: [
         {
-            name: "Vibe Coding Winner",
+            name: "Vibe Coding Participant",
             issuer: "Google",
             date: "June 2026",
             category: "participant",
@@ -662,7 +680,7 @@ export const profile: Profile = {
             name: "AI Open Innovation Challenge 2026",
             issuer: "President University & Coordinating Ministry of Economic Affairs RI",
             date: "February – August 2026",
-            category: "winner",
+            category: "participant",
             description: "National AI competition organized by President University & Kemenko Perekonomian RI with 1,041+ participants across Indonesia. Developed an AI-driven Healthcare solution (ColonyAI) for automated microbiology plate counting, laboratory precision, and ISO 17025 regulatory compliance.",
             image: "/certifications/aiopeninnovationchallenge.webp"
         }
