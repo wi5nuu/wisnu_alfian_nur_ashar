@@ -78,8 +78,8 @@ const personId = `${siteUrl}/#person`;
 const websiteId = `${siteUrl}/#website`;
 const isHome = barePath === "/";
 const crumbLabels: Record<string, string> = isId
-  ? { about: "Tentang", projects: "Proyek", skills: "Keahlian", experience: "Pengalaman", contact: "Kontak", opensource: "Open Source", cv: "CV" }
-  : { about: "About", projects: "Projects", skills: "Skills", experience: "Experience", contact: "Contact", opensource: "Open Source", cv: "CV" };
+  ? { about: "Tentang", projects: "Proyek", publications: "Publikasi", skills: "Keahlian", experience: "Pengalaman", contact: "Kontak", opensource: "Open Source", cv: "CV" }
+  : { about: "About", projects: "Projects", publications: "Publications", skills: "Skills", experience: "Experience", contact: "Contact", opensource: "Open Source", cv: "CV" };
 const segs = barePath.split("/").filter(Boolean);
 const trail =
   breadcrumbs ??
@@ -120,7 +120,14 @@ const graph: Record<string, unknown>[] = [
       "https://orcid.org/0009-0009-5828-0221",
       "https://scholar.google.com/citations?user=ygk5XD8AAAAJ",
       "https://zenodo.org/communities/wanar-research",
+      "https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=14232828",
+      "https://dev.to/wi5nuu",
+      "https://medium.com/@wisnualfiannurashar",
+      "https://news.ycombinator.com/user?id=wi5nuu",
       "https://doi.org/10.5281/zenodo.24913901",
+      "https://doi.org/10.5281/zenodo.24918274",
+      "https://doi.org/10.5281/zenodo.24918650",
+      "https://doi.org/10.5281/zenodo.24919094",
       "https://www.instagram.com/wshnn_",
       "https://line.me/ti/p/PlhxJgbURY",
     ],

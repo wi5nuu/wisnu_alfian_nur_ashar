@@ -1,0 +1,17 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Navbar from "../../components/Navbar.astro";
+import Footer from "../../components/Footer.astro";
+import PublicationsSection from "../../components/sections/Publications.astro";
+
+const title = "Publikasi, Riset & Tulisan Teknis | Wisnu Alfian Nur Ashar";
+const description = "Preprint akademik ber-DOI di Zenodo, submission JOSS dan SSRN, riset keamanan OWASP, serta artikel teknis di DEV.to dan Medium oleh Wisnu Alfian Nur Ashar.";
+---
+
+<Layout title={title} description={description}>
+  <Navbar />
+  <main id="main" tabindex="-1">
+    <PublicationsSection />
+  </main>
+  <Footer />
+</Layout>

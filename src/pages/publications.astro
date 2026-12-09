@@ -1,0 +1,17 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import PublicationsSection from "../components/sections/Publications.astro";
+
+const title = "Publications, Research & Technical Writing | Wisnu Alfian Nur Ashar";
+const description = "Academic preprints with Zenodo DOIs, JOSS and SSRN submissions, OWASP security research, and technical engineering articles on DEV.to and Medium by Wisnu Alfian Nur Ashar.";
+---
+
+<Layout title={title} description={description}>
+  <Navbar />
+  <main id="main" tabindex="-1">
+    <PublicationsSection />
+  </main>
+  <Footer />
+</Layout>

@@ -5,7 +5,7 @@ import { profile as profileId } from "../data/profile_id";
 const isId = Astro.url.pathname.startsWith('/id');
 const profile = isId ? profileId : profileEn;
 
-import { Github, Linkedin, Mail, Instagram, MessageCircle, GraduationCap, BookOpen, Database } from "lucide-astro";
+import { Github, Linkedin, Mail, Instagram, MessageCircle, GraduationCap, BookOpen, Database, Terminal, FileText } from "lucide-astro";
 
 const currentYear = new Date().getFullYear();
 
@@ -13,6 +13,7 @@ const navLinks = [
   { name: isId ? "Beranda" : "Home", href: isId ? "/id/" : "/" },
   { name: isId ? "Tentang" : "About", href: isId ? "/id/about" : "/about" },
   { name: isId ? "Proyek" : "Projects", href: isId ? "/id/projects" : "/projects" },
+  { name: isId ? "Publikasi" : "Publications", href: isId ? "/id/publications" : "/publications" },
   { name: isId ? "Kontak" : "Contact", href: isId ? "/id/contact" : "/contact" },
 ];
 ---
@@ -46,6 +47,8 @@ const navLinks = [
           { icon: BookOpen, href: profile.personalInfo.orcid || "https://orcid.org/0009-0009-5828-0221", label: "ORCID" },
           { icon: GraduationCap, href: profile.personalInfo.googleScholar || "https://scholar.google.com/citations?user=ygk5XD8AAAAJ", label: "Google Scholar" },
           { icon: Database, href: profile.personalInfo.zenodo || "https://zenodo.org/communities/wanar-research", label: "Zenodo (WANAR Research)" },
+          { icon: Terminal, href: "https://dev.to/wi5nuu", label: "DEV Community" },
+          { icon: FileText, href: "https://medium.com/@wisnualfiannurashar", label: "Medium" },
           { icon: Instagram, href: profile.personalInfo.instagram, label: "Instagram" },
           { icon: MessageCircle, href: profile.personalInfo.line, label: "Line" },
           { icon: Mail, href: `mailto:${profile.personalInfo.email}`, label: "Email" },
