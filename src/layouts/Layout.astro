@@ -9,7 +9,6 @@ import Fx from "../components/Fx.astro";
 import { profile as profileEn } from "../data/profile";
 import { profile as profileId } from "../data/profile_id";
 import { ClientRouter } from "astro:transitions";
-import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 // Hashed URLs for the two above-the-fold font files → can be preloaded safely.
 import outfit500 from "@fontsource/outfit/files/outfit-latin-500-normal.woff2?url";
@@ -67,10 +66,10 @@ const siteName = `${name} — Portfolio`;
 const ogImage = `${siteUrl}/og-image.jpg`;
 const ogAlt = `${name} — Cyber Security, AI, Software Engineering and DevOps portfolio`;
 
-// cache-bust the (un-hashed) tailwind build so a new deploy is never served stale
-let cssV = "1";
+// inline the minified tailwind build so there is zero render-blocking stylesheet request
+let tailwindCss = "";
 try {
-  cssV = createHash("md5").update(readFileSync("public/styles/tailwind.css")).digest("hex").slice(0, 8);
+  tailwindCss = readFileSync("public/styles/tailwind.css", "utf-8");
 } catch {}
 
 // ---------- structured data (one valid JSON-LD @graph) ----------
@@ -190,7 +189,7 @@ const structuredData = JSON.stringify({ "@context": "https://schema.org", "@grap
     <!-- Fonts: preload the two weights used above the fold (no swap flash, better LCP/CLS) -->
     <link rel="preload" href={outfit500} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={outfit700} as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href={`/styles/tailwind.css?v=${cssV}`} />
+    {tailwindCss ? <style is:inline set:html={tailwindCss} /> : <link rel="stylesheet" href="/styles/tailwind.css" />}
     <link rel="dns-prefetch" href="https://api.web3forms.com" />
 
     <ClientRouter />

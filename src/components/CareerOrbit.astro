@@ -354,9 +354,9 @@ const t = isId
   .cx-stage.is-3d .cx-bg { display: block; position: absolute; inset: -10% -20%; pointer-events: none; transform-style: preserve-3d; }
 
   .cx-floor {
-    position: absolute; left: 0; right: 0; bottom: -4%; height: 46%;
+    position: absolute; left: 0; right: 0; bottom: calc(-4% - 56px); height: calc(46% + 56px);
     background-image: linear-gradient(rgba(132,225,12,0.22) 1px, transparent 1px), linear-gradient(90deg, rgba(132,225,12,0.22) 1px, transparent 1px);
-    background-size: 56px 56px; transform: rotateX(72deg); transform-origin: 50% 100%;
+    background-size: 56px 56px; transform: rotateX(72deg) translate3d(0, 0, 0); transform-origin: 50% 100%;
     mask-image: radial-gradient(ellipse 60% 80% at 50% 100%, #000 20%, transparent 75%);
     -webkit-mask-image: radial-gradient(ellipse 60% 80% at 50% 100%, #000 20%, transparent 75%);
     animation: cx-floor 3s linear infinite;
@@ -364,7 +364,7 @@ const t = isId
   .cx-ring { position: absolute; left: 50%; top: 46%; width: 620px; height: 620px; margin: -310px 0 0 -310px; border-radius: 50%; border: 1px solid rgba(132,225,12,0.22); transform: rotateX(74deg); animation: cx-spin 18s linear infinite; }
   .cx-ring::before { content: ""; position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 16px var(--accent); }
   .cx-ring--2 { width: 900px; height: 900px; margin: -450px 0 0 -450px; border-color: rgba(255,255,255,0.08); animation-duration: 30s; animation-direction: reverse; }
-  @keyframes cx-floor { to { background-position: 0 56px, 0 0; } }
+  @keyframes cx-floor { to { transform: rotateX(72deg) translate3d(0, 56px, 0); } }
   @keyframes cx-spin { to { transform: rotateX(74deg) rotateZ(360deg); } }
   .cx:not(.is-in) .cx-floor, .cx:not(.is-in) .cx-ring { animation-play-state: paused; }
 
@@ -385,8 +385,9 @@ const t = isId
   .cx-kind { padding: 3px 10px; border-radius: 999px; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #0A0A0A; background: var(--accent); }
   .cx-card.is-org .cx-kind { background: transparent; color: var(--accent); border: 1px solid rgba(132,225,12,0.5); }
   .cx-live { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; color: #fff; }
-  .cx-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(132,225,12,0.6); animation: cx-pulse 1.8s infinite; }
-  @keyframes cx-pulse { 70% { box-shadow: 0 0 0 8px rgba(132,225,12,0); } 100% { box-shadow: 0 0 0 0 rgba(132,225,12,0); } }
+  .cx-live i { position: relative; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  .cx-live i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--accent); animation: cx-pulse 1.8s infinite; will-change: transform, opacity; }
+  @keyframes cx-pulse { 0% { transform: scale(1); opacity: 0.7; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
   .cx-year { margin-left: auto; font-size: 30px; font-weight: 700; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.35); letter-spacing: -0.02em; }
   .cx-card.is-front .cx-year { -webkit-text-stroke-color: var(--accent); }
   .cx-role { margin: 10px 0 0; font-family: var(--font-sans); font-size: 19px; font-weight: 600; line-height: 1.25; color: #fff; }
@@ -441,7 +442,7 @@ const t = isId
     .cx-stop { min-width: 28px; padding: 4px 0; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .cx-floor, .cx-ring, .cx-live i { animation: none; }
+    .cx-floor, .cx-ring, .cx-live i::after { animation: none; }
     .cx-stage.is-3d.is-ready .cx-card { transition-duration: 0.01s; }
   }
 </style>

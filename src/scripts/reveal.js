@@ -8,7 +8,7 @@ const SKIP = '[data-no-reveal], nav, header.site-header, .cx, .uv-root, [data-uv
 const MAX = 220;
 
 function splitWords(el) {
-  const label = (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim();
+  const label = (el.textContent || '').replace(/\s+/g, ' ').trim();
   const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
   const nodes = [];
   while (walker.nextNode()) if (walker.currentNode.nodeValue.trim()) nodes.push(walker.currentNode);
@@ -60,8 +60,13 @@ export function initReveal() {
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
 
-  els.forEach((el) => {
-    const heading = /^H[23]$/.test(el.tagName) && getComputedStyle(el).webkitTextFillColor !== 'rgba(0, 0, 0, 0)' && el.textContent.length < 140;
+  // Batch all DOM reads before any DOM writes to avoid forced reflows
+  const plan = els.map((el) => ({
+    el,
+    heading: /^H[23]$/.test(el.tagName) && getComputedStyle(el).webkitTextFillColor !== 'rgba(0, 0, 0, 0)' && el.textContent.length < 140,
+  }));
+
+  plan.forEach(({ el, heading }) => {
     if (heading) { splitWords(el); el.classList.add('rv', 'rv-words'); }
     else el.classList.add('rv', 'rv-fade');
     tagged.push(el);

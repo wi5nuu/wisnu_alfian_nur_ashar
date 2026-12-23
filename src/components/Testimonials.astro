@@ -58,7 +58,7 @@ const testimonials = isId
       {isId ? 'Mereka?' : 'Say'}
     </h2>
 
-    <div class="carousel" id="testimonials-carousel">
+    <div class="carousel" id="testimonials-carousel" data-no-reveal>
       {testimonials.map((t, i) => (
         <div class="slide" data-slide={i}>
           <div class="card">
@@ -237,7 +237,7 @@ const testimonials = isId
     margin-top: 20px;
     font-size: clamp(16px, 1.8vw, 20px);
     line-height: 1.7;
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.92);
     font-weight: 400;
   }
 
@@ -272,7 +272,7 @@ const testimonials = isId
 
   .author-role {
     font-size: 13px;
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(255, 255, 255, 0.72);
     margin: 2px 0 0;
   }
 

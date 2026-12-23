@@ -12,10 +12,12 @@ const MAGNET_SELECTOR = '.cta-button, .cv-button, .nav-cta, .uv-btn--accent';
 function setupTilt(root = document) {
   if (!finePointer() || reduced()) return () => {};
   const off = [];
-  root.querySelectorAll(TILT_SELECTOR).forEach((el) => {
-    if (el.dataset.fxTilt) return;
+  // Batch reads before writes to prevent forced reflow
+  const targets = [...root.querySelectorAll(TILT_SELECTOR)].filter((el) => !el.dataset.fxTilt);
+  const needsRel = targets.map((el) => getComputedStyle(el).position === 'static');
+  targets.forEach((el, idx) => {
     el.dataset.fxTilt = '1';
-    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    if (needsRel[idx]) el.style.position = 'relative';
     const glare = document.createElement('i');
     glare.className = 'fx-glare';
     glare.setAttribute('aria-hidden', 'true');

@@ -37,7 +37,7 @@ const t = isId
               <span class="sw-media-clip">
                 <picture>
                   <source media="(min-width: 960px)" srcset={img} />
-                  <img src={thumbOf(img)} alt="" width="640" height="360" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+                  <img src={thumbOf(img)} alt="" width="640" height="360" loading="lazy" decoding="async" />
                 </picture>
                 <span class="sw-media-shade"></span>
               </span>
@@ -52,9 +52,9 @@ const t = isId
                 {p.techStack.slice(0, 5).map((s) => <li>{s}</li>)}
               </ul>
               <div class="sw-links">
-                <a href={href} class="sw-btn sw-btn-primary">{t.detail}<ArrowUpRight class="sw-ico" /></a>
-                {p.link && p.link !== '#' && <a href={p.link} class="sw-btn" target="_blank" rel="noopener noreferrer">{t.live}<ArrowUpRight class="sw-ico" /></a>}
-                {p.github && <a href={p.github} class="sw-btn" target="_blank" rel="noopener noreferrer">{t.code}<ArrowUpRight class="sw-ico" /></a>}
+                <a href={href} class="sw-btn sw-btn-primary" aria-label={`${t.detail}: ${p.title}`}>{t.detail}<ArrowUpRight class="sw-ico" /></a>
+                {p.link && p.link !== '#' && <a href={p.link} class="sw-btn" target="_blank" rel="noopener noreferrer" aria-label={`${t.live}: ${p.title}`}>{t.live}<ArrowUpRight class="sw-ico" /></a>}
+                {p.github && <a href={p.github} class="sw-btn" target="_blank" rel="noopener noreferrer" aria-label={`${t.code}: ${p.title}`}>{t.code}<ArrowUpRight class="sw-ico" /></a>}
               </div>
             </div>
           </article>

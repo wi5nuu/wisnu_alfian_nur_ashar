@@ -133,20 +133,20 @@ const profile = isId ? profileId : profileEn;
     position: absolute;
     left: -50%;
     right: -50%;
-    bottom: -8%;
-    height: 62%;
+    bottom: calc(-8% - 64px);
+    height: calc(62% + 64px);
     background-image:
       linear-gradient(rgba(132,225,12,0.28) 1px, transparent 1px),
       linear-gradient(90deg, rgba(132,225,12,0.28) 1px, transparent 1px);
     background-size: 64px 64px;
-    transform: perspective(520px) rotateX(64deg);
+    transform: perspective(520px) rotateX(64deg) translate3d(0, 0, 0);
     transform-origin: 50% 100%;
     animation: gridFlow 2.4s linear infinite;
     mask-image: linear-gradient(to top, #000 8%, transparent 78%);
     -webkit-mask-image: linear-gradient(to top, #000 8%, transparent 78%);
-    will-change: background-position;
+    will-change: transform;
   }
-  @keyframes gridFlow { to { background-position: 0 64px, 0 0; } }
+  @keyframes gridFlow { to { transform: perspective(520px) rotateX(64deg) translate3d(0, 64px, 0); } }
   .hero-container:global(.gl-ready) .hero-grid { opacity: 0.35; }
 
   .hero-container > :global(*:not(.hero-fx)) { position: relative; z-index: 2; }
@@ -164,13 +164,13 @@ const profile = isId ? profileId : profileEn;
     color: rgba(255,255,255,0.55);
   }
   .skills-line i { width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.3); }
-  .skills-line span { animation: skillGlow 12s infinite; }
+  .skills-line span { color: var(--accent); opacity: 0.55; animation: skillGlow 12s infinite; }
   .skills-line span:nth-of-type(2) { animation-delay: 3s; }
   .skills-line span:nth-of-type(3) { animation-delay: 6s; }
   .skills-line span:nth-of-type(4) { animation-delay: 9s; }
   @keyframes skillGlow {
-    0%, 22%, 100% { color: rgba(255,255,255,0.5); }
-    4%, 18% { color: var(--accent); text-shadow: 0 0 14px rgba(132,225,12,0.55); }
+    0%, 22%, 100% { opacity: 0.55; }
+    4%, 18% { opacity: 1; }
   }
 
   /* realm portals */
@@ -210,9 +210,6 @@ const profile = isId ? profileId : profileEn;
   }
   .realm-chip:hover b, .realm-chip:focus-visible b { color: #0A0A0A; }
   .hero-container:global(.gl-ready) .realm-chip {
-    position: absolute;
-    left: 0;
-    top: 0;
     will-change: transform;
   }
   .hero-container:global(.gl-ready) .realm-row { pointer-events: none; }
